@@ -21,7 +21,7 @@ Put your own samples on the Yamaha FGDP-50. Drop sounds onto a picture of the pa
 ## Download
 **[Get the latest version](https://github.com/doomsday-fragile/fgdp50-kit-builder-app/releases/latest)**
 
-- **Mac:** `FGDP-50-Kit-Builder-Mac.dmg`, for Apple silicon (M1 or later), macOS 14 or newer
+- **Mac:** `FGDP-50-Kit-Builder-Mac.dmg`, for Apple silicon (M1 or later), macOS 14.4 or newer
 - **Windows:** `FGDP-50-Kit-Builder-Windows.exe`, for Windows 10/11, 64-bit
 
 The apps aren't signed, so your computer warns you the first time:
